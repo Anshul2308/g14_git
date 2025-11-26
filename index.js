@@ -5,6 +5,8 @@ app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 app.use('/api/blogs', require('./routes/blog.routes'));
 
+app.use('/api/users', require('./routes/userroutes'));
+
 mongoose.connect("mongodb://127.0.0.1:27017/test", {
     useNewUrlParser: true,
     useUnifiedTopology: true
